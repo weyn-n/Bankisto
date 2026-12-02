@@ -1,0 +1,135 @@
+
+/* Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #011502;
+    color: #fffaf0;
+    font-family: Arial, sans-serif;
+}
+
+/* Hero */
+
+.hero {
+    min-height: 530px;
+    background-color: #011502;
+    border: 2px solid #1d3020;
+    padding: 20px 44px;
+}
+
+/* Navbar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #fffaf0;
+    text-decoration: none;
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: #fffaf0;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/* Hero content */
+
+.hero-content {
+    max-width: 720px;
+    margin: 76px auto 0;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-weight: 500;
+    margin-bottom: 28px;
+}
+
+.hero-content p {
+    font-size: 19px;
+    line-height: 1.25;
+    font-weight: 500;
+}
+
+/* Buttons */
+
+.hero-buttons {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 8px 28px;
+    border-radius: 30px;
+    background-color: #fffaf0;
+    color: #011502;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+    .hero {
+        padding: 20px;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .hero-content {
+        margin-top: 85px;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        gap: 18px;
+    }
+}
