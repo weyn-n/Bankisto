@@ -96,6 +96,15 @@ body {
     height: 900px;
 }
 
+.benefits span {
+    width: 250;
+    height: 50;
+    color: #fffaf0;
+    font-family: "Mozilla Text", sans-serif;
+    font-size: 32px;
+    font-weight: semi-bold;
+}
+
 /* cta-section */
 
 .cta-section {
