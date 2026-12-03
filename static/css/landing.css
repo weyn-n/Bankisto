@@ -5,8 +5,8 @@
 }
 
 body {
-    background-color: #011502;
-    color: #fffaf0;
+    background-color: #FFFAF0;
+    color: #011502;
     font-family: Arial, sans-serif;
 }
 
@@ -15,7 +15,6 @@ body {
 .hero {
     height: 900px;
     background-color: #011502;
-    border: 2px solid #1d3020;
     padding: 20px 44px;
 }
 
@@ -50,6 +49,7 @@ body {
     max-width: 720px;
     margin: 76px auto 0;
     text-align: center;
+    color: #fffaf0;
 }
 
 .hero-content h1 {
