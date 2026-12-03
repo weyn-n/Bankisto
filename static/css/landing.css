@@ -84,37 +84,26 @@ body {
     transition: 0.2s ease;
 }
 
-@media (max-width: 600px) {
-    .hero {
-        padding: 20px;
-    }
+/* features */
 
-    .logo {
-        font-size: 23px;
-    }
+.features {
+    height: 1200px;
+}
 
-    .nav-links {
-        gap: 12px;
-    }
+/* benefits */
 
-    .nav-links a {
-        font-size: 14px;
-    }
+.benefits {
+    height: 900px;
+}
 
-    .hero-content {
-        margin-top: 85px;
-    }
+/* cta-section */
 
-    .hero-content h1 {
-        font-size: 30px;
-    }
+.cta-section {
+    height: 540px;
+}
 
-    .hero-content p {
-        font-size: 16px;
-    }
+/* footer */
 
-    .hero-buttons {
-        flex-direction: column;
-        gap: 18px;
-    }
+.footer {
+    height: 300;
 }
