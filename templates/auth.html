@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+
+{% block title %}Authentication{% endblock %}
+
+{% block styles %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/auth.css') }}">
+{% endblock %}
+
+{% block content %}
+
+    <div>
+
+        <h1>BANKISTO</h1>
+   
+        <!-- tabs -->
+        <div>
+            <button>Sign in</button>
+            <button>Sign up</button>
+        </div>
+
+        <!-- sign in -->
+        <form>
+            
+        </form>
+
+        <!-- sign up -->
+        <form hidden>
+
+        </form>
+
+    </div>
+
+{% endblock %}
+
+{% block scripts %}
+    <script src="{{ url_for('static', filename='js/auth.js') }}"></script>
+{% endblock %}
