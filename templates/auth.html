@@ -8,27 +8,66 @@
 
 {% block content %}
 
-    <div>
-
         <h1>BANKISTO</h1>
-   
-        <!-- tabs -->
-        <div>
-            <button>Sign in</button>
-            <button>Sign up</button>
+
+        <div class="auth-card">
+
+            <!-- tabs -->
+            <div class="tabs">
+                <button class="active">Sign in</button>
+                <button>Sign up</button>
+            </div>
+
+            <!-- sign in -->
+            <form>
+                <h3>Welcome back</h3>
+                <p>Sign in to your account to continue</p>
+
+                <div>
+                    <label for="signin-username">Username</label>
+                    <input type="text" id="signin-username" required>
+                </div>
+
+                <div>
+                    <label for="signin-password">Password</label>
+                    <input type="text" id="signin-password" required>
+                </div>
+
+                <div>
+                    <input type="checkbox" id="signin-remember">
+                    <label for="signin-remember">Remember me</label>
+                </div>
+
+                <button type="submit">Sign In</button>
+                <p>Don't have an account? <a href="#">Sign up</a></p>
+            </form>
+
+            <!-- sign up -->
+            <form hidden>
+                <h3>Create your account</h3>
+                <p>Get started with Financial Reporting Assistant</p>
+
+                <div>
+                    <label for="signup-username">Username</label>
+                    <input type="text" id="signup-username" required>
+                </div>
+
+                <div>
+                    <label for="signup-password">Password</label>
+                    <input type="text" id="signup-password" required>
+                </div>
+
+                <div>
+                    <input type="checkbox" id="signup-terms" required>
+                    <label for="signup-terms">I acknowledge the Privacy Policy and agree to the Disclaimer.</label>
+                </div>
+
+                <button type="submit">Create Account</button>
+                <p>Already have an account? <a href="#">Sign in</a></p>
+            </form>
+
         </div>
 
-        <!-- sign in -->
-        <form>
-            
-        </form>
-
-        <!-- sign up -->
-        <form hidden>
-
-        </form>
-
-    </div>
 
 {% endblock %}
 

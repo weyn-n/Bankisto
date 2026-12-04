@@ -1,0 +1,167 @@
+:root {
+    --bg-color: #fffdf9;
+    --card-bg: #07170f;
+}
+
+body {
+    background-color: var(--bg-color);
+    margin: 0;
+    padding: 20px;
+    font-family: 'Mozilla Text', sans-serif;
+}
+
+h1 {
+    font-family: 'Mozilla Headline', sans-serif;
+    font-size: 48px;
+    font-weight: bold;
+    color: var(--card-bg);
+    margin: 10px 0 30px 20px;
+}
+
+.auth-card {
+    background-color: var(--card-bg);
+    padding: 40px;
+    border-radius: 24px;
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+    color: var(--bg-color);
+    box-sizing: border-box;
+}
+
+.tabs {
+    background-color: var(--bg-color);
+    border-radius: 999px;
+    padding: 4px;
+    display: flex;
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 30px;
+}
+
+.tabs button {
+    flex: 1;
+    background: transparent;
+    border: none;
+    color: var(--card-bg);
+    padding: 10px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-family: 'Mozilla Text', sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.tabs button.active {
+    background-color: var(--card-bg);
+    color: var(--bg-color);
+}
+
+form h3 {
+    font-family: 'Mozilla Headline', sans-serif;
+    text-align: center;
+    font-size: 24px;
+    margin: 0 0 8px 0;
+    color: var(--bg-color);
+}
+
+form > p:first-of-type {
+    text-align: center;
+    font-size: 12px;
+    margin: 0 0 28px 0;
+    color: var(--bg-color);
+    opacity: 0.85;
+}
+
+label {
+    display: block;
+    font-size: 12px;
+    color: var(--bg-color);
+    margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="password"] {
+    font-family: 'Mozilla Text', sans-serif;
+    width: 100%;
+    padding: 12px 16px;
+    margin-bottom: 18px;
+    background-color: var(--bg-color);
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+    color: var(--card-bg);
+    box-sizing: border-box;
+    outline: none;
+}
+
+form div:last-of-type {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 4px;
+    margin-bottom: 24px;
+}
+
+input[type="checkbox"] {
+    appearance: none; 
+    -webkit-appearance: none;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%; 
+    background-color: var(--bg-color);
+    border: 2px solid var(--card-bg); 
+    cursor: pointer;
+    margin: 0;
+    position: relative;
+    outline: none;
+}
+
+input[type="checkbox"]:checked {
+    background-color: var(--card-bg); 
+    border: 2px solid var(--bg-color);
+}
+
+form div:last-of-type label {
+    margin: 0;
+    font-size: 12px;
+    color: var(--bg-color);
+    cursor: pointer;
+}
+
+form button[type="submit"] {
+    font-family: 'Mozilla Headline', sans-serif;
+    display: block;
+    width: 200px;
+    margin: 0 auto 20px auto;
+    background-color: var(--bg-color);
+    color: var(--card-bg);
+    border: none;
+    border-radius: 12px;
+    padding: 14px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+form button[type="submit"]:hover {
+    opacity: 0.9;
+}
+
+form > p:last-of-type {
+    text-align: center;
+    font-size: 12px;
+    margin: 0;
+    color: var(--bg-color);
+}
+
+form > p:last-of-type a {
+    color: var(--bg-color);
+    text-decoration: none;
+    font-weight: normal;
+}
+
+form > p:last-of-type a:hover {
+    text-decoration: underline;
+}
