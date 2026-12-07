@@ -33,7 +33,7 @@
                     Get Started
                 </a>
 
-                <a href="#" class="btn btn-secondary">
+                <a href="#features" class="btn btn-secondary">
                     Explore Features
                 </a>
             </div>
@@ -42,27 +42,125 @@
 
     <!-- Features -->
 
-    <section class="features">
-
+    <section class="features" id="features">
+        <div class="features-header">
+            <span class="badge">Features</span>
+            <h2>Powerful Tools for Better Financial Reporting</h2>
+            <p>Everything you need to organize, prepare and review your financial statements</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-image"></div>
+                <h3>Financial Overview</h3>
+                <p>Get a clear overview of your company's financial position. Access key financial figures and monitor important reporting indicators in one place</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-image"></div>
+                <h3>Reporting & Documentation</h3>
+                <p>Prepare professional financial reports and supporting documentation. Export your results in convenient formats</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-image"></div>
+                <h3>Data Management</h3>
+                <p>Import, organize and categorize financial information. Keep your reporting data structured and accessible</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-image"></div>
+                <h3>Financial Statement Management</h3>
+                <p>Create and manage structured financial statements, including balance sheets, income statements and cash flow statements</p>
+            </div>
+        </div>
     </section>
 
     <!-- Benefits -->
 
     <section class="benefits">
+        <div class="benefits-header">
+            <span class="badge">Benefits</span>
+            <h2>Why Choose Our Financial Reporting Platform?</h2>
+            <p>Designed to make financial reporting more organized, transparent and manageable</p>
+        </div>
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <h3>Improved Financial Clarity</h3>
+                <p>Bring financial information together in a structured environment and gain a clearer understanding of your company's financial position</p>
+            </div>
 
+            <div class="benefit-card">
+                <h3>Structured Reporting</h3>
+                <p>Work with standardized financial statement structures and maintain consistency throughout the reporting process</p>
+            </div>
+
+            <div class="benefit-card">
+                <h3>Greater Transparency</h3>
+                <p>Keep track of financial data, reporting adjustments and supporting documentation</p>
+            </div>
+
+            <div class="benefit-card">
+                <h3>Efficient Workflows</h3>
+                <p>Reduce repetitive manual tasks and make your financial reporting process more organized</p>
+            </div>
+        </div>
     </section>
 
     <!-- Final CTA section -->
 
     <section class="cta-section">
-
+        <div class="cta-box">
+            <h2>Bring Structure to Your<br>Financial Reporting</h2>
+            <p>Manage financial information, prepare statements and organize your reporting process with greater clarity and confidence</p>
+            <div class="cta-buttons">
+                <a href="{{ url_for('auth') }}" class="btn btn-light">Get Started</a>
+                <a href="#" class="btn btn-light">Contact Us</a>
+            </div>
+        </div>
     </section>
 
     <!-- Footer -->
 
-    <section class="footer">
-
-    </section>
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-columns">
+                <div class="footer-col">
+                    <h4>Project</h4>
+                    <ul>
+                        <li><a href="#">About the Project</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#">Reporting Standards</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Team</h4>
+                    <ul>
+                        <li><a href="#">Our Team</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="https://github.com/weyn-n/Bankisto" target="_blank">GitHub Repository</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Information</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Disclaimer</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Bankisto · Student Project</p>
+                <a href="https://github.com/weyn-n/Bankisto" target="_blank" class="github-link" aria-label="GitHub Repository">
+                    <svg height="24" width="24" viewBox="0 0 16 16" fill="#fffaf0">
+                        <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.22 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"></path>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </footer>
 
 {% endblock %}    
 
