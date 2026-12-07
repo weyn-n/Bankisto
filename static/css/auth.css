@@ -1,6 +1,7 @@
 :root {
-    --bg-color: #fffdf9;
+    --bg-color: #fffdf0;
     --card-bg: #07170f;
+    --basic-cl: #ffffff;
 }
 
 body {
@@ -87,7 +88,7 @@ input[type="password"] {
     width: 100%;
     padding: 12px 16px;
     margin-bottom: 18px;
-    background-color: var(--bg-color);
+    background-color: var(--basic-cl);
     border: none;
     border-radius: 10px;
     font-size: 14px;
