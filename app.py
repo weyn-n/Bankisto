@@ -12,6 +12,9 @@ def landing():
 def auth():
     return render_template("auth.html")
 
+@app.route("/dasboard")
+def dashboard():
+    return render_template("dashboard.html")
 
 if __name__ == "__main__":
     app.run(debug=True)
