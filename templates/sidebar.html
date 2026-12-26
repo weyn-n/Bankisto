@@ -1,37 +1,53 @@
-<aside>
-    <h1>BANKISTO</h1>
-
-    <a href="{{ url_for('dashboard') }}" class="sidebar-link">
-        <img src="" alt="">
-        <span>Dashboard</span>
-    </a>
-    <a href="" class="sidebar-link">
-        <img src="" alt="">
-        <span>My reports</span>
-    </a>
-    <a href="" class="sidebar-link">
-        <img src="" alt="">
-        <span>Organization</span>
-    </a>
-
-    <hr>
-
-    <a href="" class="sidebar-link">
-        <img src="" alt="">
-        <span>Settings</span>
-    </a>
-    <a href="" class="sidebar-link">
-        <img src="" alt="">
-        <span>Documentation</span>
-    </a>
-
-    <hr>
-
-    <img src="{{ url_for('static', filename='images/avatar.svg') }}" width="36" height="36" alt="">
-    <span>Username</span>
-    <a href="">
-        <img src="{{ url_for('static', filename='images/log-out.svg') }}" alt="">
-    </a>
+<div class="sidebar">
     
+    <div class="sidebar-navigation">
 
-</aside>
+        <h1>BANKISTO</h1>
+
+        <a href="{{ url_for('dashboard') }}" class="sidebar-link {% if request.endpoint == 'dashboard' %}active{% endif %}">
+            <img src="{{ url_for('static', filename='images/dashboard.svg') }}" alt="">
+            <span>Dashboard</span>
+            <!--  -->
+        </a> 
+        <a href="" class="sidebar-link">
+            <img src="{{ url_for('static', filename='images/my-reports.svg') }}" alt="">
+            <span>My reports</span>
+        </a>
+        <a href="" class="sidebar-link">
+            <img src="{{ url_for('static', filename='images/organization.svg') }}" alt="">
+            <span>Organization</span>
+        </a>
+
+        <hr class="sidebar-divider">
+
+        <a href="{{ url_for('settings') }}" class="sidebar-link {% if request.endpoint == 'settings' %}active{% endif %}">
+            <img src="{{ url_for('static', filename='images/settings.svg') }}" alt="">
+            <span>Settings</span>
+        </a>
+
+        <a href="" class="sidebar-link">
+            <img src="{{ url_for('static', filename='images/documentation.svg') }}" alt="">
+            <span>Documentation</span>
+        </a>
+
+    </div>
+
+    <div class="sidebar-user">
+
+        <hr class="sidebar-divider">
+
+        <div class="user-profile">
+
+           <img src="{{ url_for('static', filename='images/avatar.svg') }}" width="36" height="36" alt="">
+
+            <span>Username</span>
+
+            <a href="">
+                <img src="{{ url_for('static', filename='images/log-out.svg') }}" alt="">
+            </a>
+
+        </div>
+
+    </div> 
+
+</div>
